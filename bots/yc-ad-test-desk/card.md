@@ -4,7 +4,7 @@
 
 > Found our first winning angle in 3 days, then kept iterating on the winners. Plans your ad tests before you spend and tells you which ads really won and what to try next.
 
-Import into Grok Bot: TEMPLATE_LINK (yc-ad-test-desk)
+Import into Grok Bot: [yc-ad-test-desk](https://x.ai/bot/a1xhrBM2N63HEiKfz1wnD)
 
 ## Skills in this bot
 

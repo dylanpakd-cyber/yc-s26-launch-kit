@@ -4,7 +4,7 @@
 
 > The Grok Bot we used to hit 1.4M views on X in 3 days. Runs your 48-hour launch on X: the founder post, quote-post drafts for your network and a launch-day plan. It drafts; you post.
 
-Import into Grok Bot: TEMPLATE_LINK (yc-x-launch-desk)
+Import into Grok Bot: [yc-x-launch-desk](https://x.ai/bot/1UovY14yuD7B41y2dJPsQ)
 
 ## Skills in this bot
 
