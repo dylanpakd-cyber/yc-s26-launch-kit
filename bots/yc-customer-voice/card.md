@@ -4,7 +4,7 @@
 
 > Found the real reason people bought our product. Turns your customer calls, reviews and comments into a sourced research doc, a ranked objection list and buyer profiles.
 
-Import into Grok Bot: TEMPLATE_LINK (yc-customer-voice)
+Import into Grok Bot: [yc-customer-voice](https://x.ai/bot/T9xwXkhE5StT_vaPxTDxN)
 
 ## Skills in this bot
 

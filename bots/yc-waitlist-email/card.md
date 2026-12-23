@@ -4,7 +4,7 @@
 
 > Helped us turn 1,000+ reservations into 100 backers in the first 24 hours. Writes the emails that turn your waitlist into customers.
 
-Import into Grok Bot: TEMPLATE_LINK (yc-waitlist-email)
+Import into Grok Bot: [yc-waitlist-email](https://x.ai/bot/nyhRVRkP9GFMkAu3l0-of)
 
 ## Skills in this bot
 

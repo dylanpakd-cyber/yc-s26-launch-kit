@@ -4,7 +4,7 @@
 
 > Sharpened our LinkedIn and X posts for launch. Turns your messy launch thoughts into clear posts and essays in your own voice.
 
-Import into Grok Bot: TEMPLATE_LINK (yc-launch-copy)
+Import into Grok Bot: [yc-launch-copy](https://x.ai/bot/ceUqcUFOaES7TSviF--79)
 
 ## Skills in this bot
 

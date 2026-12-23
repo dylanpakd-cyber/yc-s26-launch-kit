@@ -4,7 +4,7 @@
 
 > Studied over $3.3B in ad spend. Turns a competitor ad or your product notes into ready-to-film briefs, hooks and scripts, and checks every claim before you ship.
 
-Import into Grok Bot: TEMPLATE_LINK (yc-launch-ads)
+Import into Grok Bot: [yc-launch-ads](https://x.ai/bot/HEtN0ZzEjptl8fDQdXs89)
 
 ## Skills in this bot
 

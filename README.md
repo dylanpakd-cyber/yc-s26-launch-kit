@@ -16,12 +16,12 @@ Each bot is a Grok Bot template. Import it, then say "start". The bots carry the
 
 | Bot | Import |
 |---|---|
-| YC X Launch Desk | TEMPLATE_LINK |
-| YC Launch Ads | TEMPLATE_LINK |
-| YC Ad Test Desk | TEMPLATE_LINK |
-| YC Waitlist Email | TEMPLATE_LINK |
-| YC Customer Voice | TEMPLATE_LINK |
-| YC Launch Copy | TEMPLATE_LINK |
+| YC X Launch Desk | [Add to Grok Bot](https://x.ai/bot/1UovY14yuD7B41y2dJPsQ) |
+| YC Launch Ads | [Add to Grok Bot](https://x.ai/bot/HEtN0ZzEjptl8fDQdXs89) |
+| YC Ad Test Desk | [Add to Grok Bot](https://x.ai/bot/a1xhrBM2N63HEiKfz1wnD) |
+| YC Waitlist Email | [Add to Grok Bot](https://x.ai/bot/nyhRVRkP9GFMkAu3l0-of) |
+| YC Customer Voice | [Add to Grok Bot](https://x.ai/bot/T9xwXkhE5StT_vaPxTDxN) |
+| YC Launch Copy | [Add to Grok Bot](https://x.ai/bot/ceUqcUFOaES7TSviF--79) |
 
 Templates have a size limit and run no code, so the template edition is slimmer and its checks are written checklists applied by hand. This repo has the long form.
 
@@ -56,12 +56,12 @@ Rather work from the clone? Open the repo in your agent: [AGENTS.md](AGENTS.md) 
 
 | Bot | What it did for us | Skills | Check scripts | Grok Bot template |
 |---|---|---|---|---|
-| [YC X Launch Desk](bots/yc-x-launch-desk/card.md) | The Grok Bot we used to hit 1.4M views on X in 3 days. Runs your 48-hour launch on X: the founder post, quote-post drafts for your network and a launch-day plan. It drafts; you post. | 11 | 10 | TEMPLATE_LINK |
-| [YC Launch Ads](bots/yc-launch-ads/card.md) | Studied over $3.3B in ad spend. Turns a competitor ad or your product notes into ready-to-film briefs, hooks and scripts, and checks every claim before you ship. | 12 | 8 | TEMPLATE_LINK |
-| [YC Ad Test Desk](bots/yc-ad-test-desk/card.md) | Found our first winning angle in 3 days, then kept iterating on the winners. Plans your ad tests before you spend and tells you which ads really won and what to try next. | 7 | 5 | TEMPLATE_LINK |
-| [YC Waitlist Email](bots/yc-waitlist-email/card.md) | Helped us turn 1,000+ reservations into 100 backers in the first 24 hours. Writes the emails that turn your waitlist into customers. | 11 | 6 | TEMPLATE_LINK |
-| [YC Customer Voice](bots/yc-customer-voice/card.md) | Found the real reason people bought our product. Turns your customer calls, reviews and comments into a sourced research doc, a ranked objection list and buyer profiles. | 12 | 8 | TEMPLATE_LINK |
-| [YC Launch Copy](bots/yc-launch-copy/card.md) | Sharpened our LinkedIn and X posts for launch. Turns your messy launch thoughts into clear posts and essays in your own voice. | 12 | 8 | TEMPLATE_LINK |
+| [YC X Launch Desk](bots/yc-x-launch-desk/card.md) | The Grok Bot we used to hit 1.4M views on X in 3 days. Runs your 48-hour launch on X: the founder post, quote-post drafts for your network and a launch-day plan. It drafts; you post. | 11 | 10 | [Add to Grok Bot](https://x.ai/bot/1UovY14yuD7B41y2dJPsQ) |
+| [YC Launch Ads](bots/yc-launch-ads/card.md) | Studied over $3.3B in ad spend. Turns a competitor ad or your product notes into ready-to-film briefs, hooks and scripts, and checks every claim before you ship. | 12 | 8 | [Add to Grok Bot](https://x.ai/bot/HEtN0ZzEjptl8fDQdXs89) |
+| [YC Ad Test Desk](bots/yc-ad-test-desk/card.md) | Found our first winning angle in 3 days, then kept iterating on the winners. Plans your ad tests before you spend and tells you which ads really won and what to try next. | 7 | 5 | [Add to Grok Bot](https://x.ai/bot/a1xhrBM2N63HEiKfz1wnD) |
+| [YC Waitlist Email](bots/yc-waitlist-email/card.md) | Helped us turn 1,000+ reservations into 100 backers in the first 24 hours. Writes the emails that turn your waitlist into customers. | 11 | 6 | [Add to Grok Bot](https://x.ai/bot/nyhRVRkP9GFMkAu3l0-of) |
+| [YC Customer Voice](bots/yc-customer-voice/card.md) | Found the real reason people bought our product. Turns your customer calls, reviews and comments into a sourced research doc, a ranked objection list and buyer profiles. | 12 | 8 | [Add to Grok Bot](https://x.ai/bot/T9xwXkhE5StT_vaPxTDxN) |
+| [YC Launch Copy](bots/yc-launch-copy/card.md) | Sharpened our LinkedIn and X posts for launch. Turns your messy launch thoughts into clear posts and essays in your own voice. | 12 | 8 | [Add to Grok Bot](https://x.ai/bot/ceUqcUFOaES7TSviF--79) |
 
 Suggested order for one launch: Customer Voice, then Launch Copy and Launch Ads, then Waitlist Email, then X Launch Desk on launch day, then Ad Test Desk once ads are ready to spend. The shared skill [`launch-kit-handoffs`](shared/launch-kit-handoffs/SKILL.md) has the full map and a hand-off packet to paste between bots. Every bot also works on its own.
 
